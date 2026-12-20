@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
-  <line x1="6" y1="8" x2="100" y2="8" stroke="#b8823c" stroke-width="1" stroke-opacity="0.48"/>
-  <line x1="140" y1="8" x2="234" y2="8" stroke="#b8823c" stroke-width="1" stroke-opacity="0.48"/>
-  <line x1="78" y1="5" x2="78" y2="11" stroke="#d4a96a" stroke-width="1" stroke-opacity="0.5"/>
-  <line x1="162" y1="5" x2="162" y2="11" stroke="#d4a96a" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="6" y1="8" x2="100" y2="8" stroke="#7d9e8d" stroke-width="1" stroke-opacity="0.48"/>
+  <line x1="140" y1="8" x2="234" y2="8" stroke="#7d9e8d" stroke-width="1" stroke-opacity="0.48"/>
+  <line x1="78" y1="5" x2="78" y2="11" stroke="#a8bfb3" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="162" y1="5" x2="162" y2="11" stroke="#a8bfb3" stroke-width="1" stroke-opacity="0.5"/>
   <!-- Crosshair / lantern flame emblem -->
-  <circle cx="120" cy="8" r="5.5" fill="#2e2a26" stroke="#b8823c" stroke-width="0.9"/>
-  <line x1="112" y1="8" x2="128" y2="8" stroke="#d4a96a" stroke-width="0.8"/>
-  <line x1="120" y1="1.5" x2="120" y2="14.5" stroke="#d4a96a" stroke-width="0.8"/>
-  <circle cx="120" cy="8" r="2" fill="#d4a96a"/>
+  <circle cx="120" cy="8" r="5.5" fill="#1a3326" stroke="#7d9e8d" stroke-width="0.9"/>
+  <line x1="112" y1="8" x2="128" y2="8" stroke="#a8bfb3" stroke-width="0.8"/>
+  <line x1="120" y1="1.5" x2="120" y2="14.5" stroke="#a8bfb3" stroke-width="0.8"/>
+  <circle cx="120" cy="8" r="2" fill="#a8bfb3"/>
 </svg>

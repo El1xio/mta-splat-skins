@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 205" fill="none">
   <!-- Angular runic corner frame -->
-  <path d="M6 6 L190 6 L170 20 L20 20 L20 170 L6 190 Z" fill="#2d5942" stroke="#0b1410" stroke-width="1.6"/>
-  <path d="M12 12 L166 12 M12 12 L12 166" stroke="#9ab0a5" stroke-width="1.2" stroke-opacity="0.65"/>
+  <path d="M6 6 L190 6 L170 20 L20 20 L20 170 L6 190 Z" fill="#594736" stroke="#14100d" stroke-width="1.6"/>
+  <path d="M12 12 L166 12 M12 12 L12 166" stroke="#c99b5b" stroke-width="1.2" stroke-opacity="0.65"/>
 
   <!-- Jagged primal inner chevron -->
-  <path d="M24 24 L98 24 L76 42 L42 42 L42 76 L24 98 Z" fill="#1d3b2c" stroke="#9ab0a5" stroke-width="1.1" stroke-opacity="0.6"/>
+  <path d="M24 24 L98 24 L76 42 L42 42 L42 76 L24 98 Z" fill="#332920" stroke="#c99b5b" stroke-width="1.1" stroke-opacity="0.6"/>
 
   <!-- Triple claw-slash marks -->
-  <path d="M36 108 L108 36 L114 34 L40 114 Z" fill="#9ab0a5" fill-opacity="0.68" stroke="#0b1410" stroke-width="0.7"/>
-  <path d="M52 124 L124 52 L130 50 L56 130 Z" fill="#7a9487" fill-opacity="0.58" stroke="#0b1410" stroke-width="0.7"/>
-  <path d="M72 132 L132 72 L136 72 L76 136 Z" fill="#9ab0a5" fill-opacity="0.45" stroke="#0b1410" stroke-width="0.6"/>
+  <path d="M36 108 L108 36 L114 34 L40 114 Z" fill="#c99b5b" fill-opacity="0.68" stroke="#14100d" stroke-width="0.7"/>
+  <path d="M52 124 L124 52 L130 50 L56 130 Z" fill="#a67c44" fill-opacity="0.58" stroke="#14100d" stroke-width="0.7"/>
+  <path d="M72 132 L132 72 L136 72 L76 136 Z" fill="#c99b5b" fill-opacity="0.45" stroke="#14100d" stroke-width="0.6"/>
 
   <!-- Crescent moon emblem -->
-  <path d="M40 24 A16 16 0 1 0 56 44 A12 12 0 1 1 40 24 Z" fill="#9ab0a5" stroke="#0b1410" stroke-width="0.9"/>
+  <path d="M40 24 A16 16 0 1 0 56 44 A12 12 0 1 1 40 24 Z" fill="#c99b5b" stroke="#14100d" stroke-width="0.9"/>
 
   <!-- Angular runic notches -->
-  <polygon points="122,20 130,30 138,20" fill="#1d3b2c" stroke="#9ab0a5" stroke-width="0.8"/>
-  <polygon points="20,122 30,130 20,138" fill="#1d3b2c" stroke="#9ab0a5" stroke-width="0.8"/>
-  <polygon points="154,20 162,28 170,20" fill="#1d3b2c" stroke="#9ab0a5" stroke-width="0.8"/>
-  <polygon points="20,154 28,162 20,170" fill="#1d3b2c" stroke="#9ab0a5" stroke-width="0.8"/>
+  <polygon points="122,20 130,30 138,20" fill="#332920" stroke="#c99b5b" stroke-width="0.8"/>
+  <polygon points="20,122 30,130 20,138" fill="#332920" stroke="#c99b5b" stroke-width="0.8"/>
+  <polygon points="154,20 162,28 170,20" fill="#332920" stroke="#c99b5b" stroke-width="0.8"/>
+  <polygon points="20,154 28,162 20,170" fill="#332920" stroke="#c99b5b" stroke-width="0.8"/>
 </svg>

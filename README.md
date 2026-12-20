@@ -20,10 +20,10 @@ Module **Foundry VTT v14** pour le système **Chronicles of Darkness 2e (`mta`)*
 | :--- | :--- | :--- |
 | `vampire` | Pourpre gothique, filigranes & rose épineuse (`Amiri`) | `ghoul` |
 | `mage` | Saphir & géométrie sacrée / astrolabe (`Amiri`) | `scelesti`, `proximi`, `archmaster` |
-| `werewolf` | Pin-argent primal, griffures & croissant lunaire (`Modesto Condensed`) | — |
+| `werewolf` | Bronze & terre brute, griffures & croissant lunaire (`Modesto Condensed`) | — |
 | `changeling` | Émeraude de la Haie Art Nouveau, ronces & feuilles (`Amiri italic`) | `fetch`, `trueFae` |
 | `demon` | Acier-cyan cyber-occulte, angles biseautés & engrenages (`Bruno Ace`) | — |
-| `hunter` | Acier canon de fusil & ambre lanterne, rivets tactiques (`Signika Negative`) | — |
+| `hunter` | Vert pin tactique & acier argenté, rivets & réticule (`Signika Negative`) | — |
 | `sinEater` | Sarcelle spectral & os pâle, fer forgé funéraire (`Amiri`) | — |
 | `mummy` | Or bruni & lapis pharaonique, géométrie de temple (`Modesto Condensed`) | — |
 | `deviant` | Ocre de danger & acier clinique, fissures & boulons (`Bruno Ace`) | — |

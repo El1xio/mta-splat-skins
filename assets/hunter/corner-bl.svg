@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <g transform="translate(0 64) scale(1 -1)">
-  <path d="M2 56 L2 2 L56 2" stroke="#4f4a44" stroke-width="2.2" stroke-opacity="0.46"/>
-  <path d="M7 38 L7 7 L38 7" stroke="#b8823c" stroke-width="1" stroke-opacity="0.34"/>
-  <circle cx="12" cy="12" r="1.8" fill="#d4a96a" fill-opacity="0.42"/>
-  <circle cx="32" cy="7" r="1.3" fill="#b8823c" fill-opacity="0.32"/>
-  <circle cx="7" cy="32" r="1.3" fill="#b8823c" fill-opacity="0.32"/>
-  <line x1="50" y1="2" x2="50" y2="8" stroke="#b8823c" stroke-width="1.2" stroke-opacity="0.34"/>
-  <line x1="2" y1="50" x2="8" y2="50" stroke="#b8823c" stroke-width="1.2" stroke-opacity="0.34"/>
+  <path d="M2 56 L2 2 L56 2" stroke="#2d5942" stroke-width="2.2" stroke-opacity="0.46"/>
+  <path d="M7 38 L7 7 L38 7" stroke="#7d9e8d" stroke-width="1" stroke-opacity="0.34"/>
+  <circle cx="12" cy="12" r="1.8" fill="#a8bfb3" fill-opacity="0.42"/>
+  <circle cx="32" cy="7" r="1.3" fill="#7d9e8d" fill-opacity="0.32"/>
+  <circle cx="7" cy="32" r="1.3" fill="#7d9e8d" fill-opacity="0.32"/>
+  <line x1="50" y1="2" x2="50" y2="8" stroke="#7d9e8d" stroke-width="1.2" stroke-opacity="0.34"/>
+  <line x1="2" y1="50" x2="8" y2="50" stroke="#7d9e8d" stroke-width="1.2" stroke-opacity="0.34"/>
   </g>
 </svg>
