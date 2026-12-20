@@ -2,7 +2,7 @@
   "id": "mta-splat-skins",
   "title": "MtA - Splat Sheet Skins",
   "description": "Applique une touche visuelle subtile dédiée à chaque splat surnaturel (les mortels conservent la fiche d'origine) sur la fiche de personnage du système MtA.",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "authors": [
     {
       "name": "El1xio"
@@ -21,6 +21,9 @@
       }
     ]
   },
+  "url": "https://github.com/El1xio/mta-splat-skins",
+  "manifest": "https://github.com/El1xio/mta-splat-skins/releases/latest/download/module.json",
+  "download": "https://github.com/El1xio/mta-splat-skins/releases/download/v1.0.0/mta-splat-skins.zip",
   "esmodules": [
     "scripts/mta-splat-skins.js"
   ],
