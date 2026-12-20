@@ -7,7 +7,7 @@
       },
       "EnableOrnaments": {
         "Name": "Activer les ornements décoratifs",
-        "Hint": "Affiche de discrets accents gothiques propres à chaque splat (coins filigranés, encadrement de portrait, ornement du nom et barre de macros)."
+        "Hint": "Affiche de discrets accents décoratifs propres à chaque splat (coins filigranés, encadrement de portrait, ornement du nom et barre de macros)."
       },
       "EnableSplatFonts": {
         "Name": "Activer la typographie par splat",

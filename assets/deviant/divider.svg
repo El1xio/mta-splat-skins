@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <line x1="6" y1="8" x2="98" y2="8" stroke="#c4b258" stroke-width="1" stroke-opacity="0.48"/>
+  <line x1="142" y1="8" x2="234" y2="8" stroke="#c4b258" stroke-width="1" stroke-opacity="0.48"/>
+  <!-- Fractured prism center -->
+  <polygon points="108,8 118,2 120,8 118,14" fill="#8c7a26" fill-opacity="0.72" stroke="#c4b258" stroke-width="0.7"/>
+  <polygon points="132,8 122,2 120,8 122,14" fill="#7a7d70" fill-opacity="0.72" stroke="#c4b258" stroke-width="0.7"/>
+  <line x1="115" y1="1" x2="125" y2="15" stroke="#e6d687" stroke-width="0.8"/>
+</svg>

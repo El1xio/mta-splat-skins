@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 205 205" fill="none">
+  <!-- Hammered copper alchemical corner frame -->
+  <path d="M6 6 L190 6 L176 20 L20 20 L20 176 L6 190 Z" fill="#8f4222" stroke="#1a0d08" stroke-width="1.6"/>
+  <path d="M12 12 L172 12 M12 12 L12 172" stroke="#cf8350" stroke-width="1.1" stroke-opacity="0.7"/>
+
+  <!-- Sutured iron stitches along arms -->
+  <line x1="78" y1="14" x2="78" y2="26" stroke="#1a0d08" stroke-width="2"/>
+  <line x1="94" y1="14" x2="94" y2="26" stroke="#1a0d08" stroke-width="2"/>
+  <line x1="14" y1="78" x2="26" y2="78" stroke="#1a0d08" stroke-width="2"/>
+  <line x1="14" y1="94" x2="26" y2="94" stroke="#1a0d08" stroke-width="2"/>
+
+  <!-- Crucible arc & Azoth flame triangle -->
+  <path d="M24 124 A100 100 0 0 0 124 24" stroke="#cf8350" stroke-width="1.4" stroke-opacity="0.65"/>
+  <polygon points="40,24 54,48 26,48" fill="#42251a" stroke="#cf8350" stroke-width="1.3"/>
+  <polygon points="40,32 46,44 34,44" fill="#cf8350"/>
+  <circle cx="40" cy="40" r="2.2" fill="#f0c094"/>
+</svg>

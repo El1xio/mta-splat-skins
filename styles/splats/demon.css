@@ -1,0 +1,82 @@
+/* MtA - Splat Sheet Skins: Demon Subtle Cyber-Occult Touch
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-demon`.
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-demon {
+  --background-sheet-1:
+    linear-gradient(#1f5a6685, #102a30d4, #0d181cd6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#1f5a6685, #102a30d4, #0d181cd6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#246b7ae8, #14363deb, #162b30e8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-goldBorder:
+    linear-gradient(to right, #133942e0, #348191e0, #b08d5be3, #348191e0, #133942e8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+
+  --border-window-content: 5px ridge #20525e;
+  --border-characterPortrait: 5px ridge #2c7080;
+  --border-tab-active: 3px ridge #3b8494;
+  --border-header: 2px solid #4c9aad;
+  --border-macroBar: 2px solid #2e5d69;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon .window-header {
+  border-bottom: 1px solid #3b8494;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon .character-type {
+  background: var(--background-goldBorder);
+  border-color: #2c7080;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon.mta-splat-ornaments {
+  --background-macroBar:
+    url("../../assets/demon/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/demon/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/demon/corner-tl.svg") no-repeat left 3px top 3px / 36px 36px,
+    url("../../assets/demon/corner-tr.svg") no-repeat right 3px top 3px / 36px 36px,
+    url("../../assets/demon/corner-bl.svg") no-repeat left 3px bottom 3px / 36px 36px,
+    url("../../assets/demon/corner-br.svg") no-repeat right 3px bottom 3px / 36px 36px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 12px rgba(14, 52, 62, 0.3);
+  background:
+    url("../../assets/demon/corner-tl.svg") no-repeat left 2px top 2px / 22px 22px,
+    url("../../assets/demon/corner-tr.svg") no-repeat right 2px top 2px / 22px 22px,
+    url("../../assets/demon/corner-bl.svg") no-repeat left 2px bottom 2px / 22px 22px,
+    url("../../assets/demon/corner-br.svg") no-repeat right 2px bottom 2px / 22px 22px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 11px;
+  opacity: 0.78;
+  background: url("../../assets/demon/divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-demon.mta-splat-fonts .characterSheet h1.character-name input {
+  font-family: "Bruno Ace", "Signika", sans-serif;
+  letter-spacing: 0.04em;
+  font-size: 0.92em;
+}

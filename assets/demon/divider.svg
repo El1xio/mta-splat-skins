@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <line x1="6" y1="8" x2="100" y2="8" stroke="#69b2c2" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="140" y1="8" x2="234" y2="8" stroke="#69b2c2" stroke-width="1" stroke-opacity="0.5"/>
+  <path d="M60 8 L66 5 L92 5 L96 8 L92 11 L66 11 Z" fill="#102b32" stroke="#69b2c2" stroke-width="0.6" stroke-opacity="0.55"/>
+  <path d="M180 8 L174 5 L148 5 L144 8 L148 11 L174 11 Z" fill="#102b32" stroke="#69b2c2" stroke-width="0.6" stroke-opacity="0.55"/>
+  <!-- Hexagonal gear-eye node -->
+  <polygon points="120,2 126,5 126,11 120,14 114,11 114,5" fill="#102b32" stroke="#b08d5b" stroke-width="0.9"/>
+  <circle cx="120" cy="8" r="2.2" fill="#69b2c2"/>
+</svg>

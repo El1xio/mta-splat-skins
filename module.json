@@ -1,8 +1,8 @@
 {
   "id": "mta-splat-skins",
   "title": "MtA - Splat Sheet Skins",
-  "description": "Applique un habillage visuel dédié à chaque splat (Vampire, etc.) sur la fiche de personnage du système MtA tout en conservant sa mise en page d'origine.",
-  "version": "0.1.0",
+  "description": "Applique une touche visuelle subtile dédiée à chaque splat surnaturel (les mortels conservent la fiche d'origine) sur la fiche de personnage du système MtA.",
+  "version": "0.2.0",
   "authors": [
     {
       "name": "El1xio"
@@ -26,7 +26,17 @@
   ],
   "styles": [
     "styles/base.css",
-    "styles/splats/vampire.css"
+    "styles/splats/vampire.css",
+    "styles/splats/mage.css",
+    "styles/splats/werewolf.css",
+    "styles/splats/changeling.css",
+    "styles/splats/demon.css",
+    "styles/splats/hunter.css",
+    "styles/splats/sin-eater.css",
+    "styles/splats/mummy.css",
+    "styles/splats/deviant.css",
+    "styles/splats/promethean.css",
+    "styles/splats/horror.css"
   ],
   "languages": [
     {

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <line x1="6" y1="8" x2="96" y2="8" stroke="#d9b566" stroke-width="1" stroke-opacity="0.54"/>
+  <line x1="144" y1="8" x2="234" y2="8" stroke="#d9b566" stroke-width="1" stroke-opacity="0.54"/>
+  <!-- Winged sun-disk motif -->
+  <path d="M96 8 L108 4 L114 8 L108 12 Z" fill="#2b4478" stroke="#d9b566" stroke-width="0.7"/>
+  <path d="M144 8 L132 4 L126 8 L132 12 Z" fill="#2b4478" stroke="#d9b566" stroke-width="0.7"/>
+  <circle cx="120" cy="8" r="5" fill="#b38832" stroke="#f0d998" stroke-width="0.9"/>
+  <circle cx="120" cy="8" r="2.1" fill="#2b4478"/>
+</svg>

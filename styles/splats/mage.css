@@ -1,0 +1,113 @@
+/* MtA - Splat Sheet Skins: Mage Subtle Arcane Touch
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-mage`.
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-mage {
+  --background-sheet-1:
+    linear-gradient(#243c7a85, #141e3bd4, #0f1624d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#243c7a85, #141e3bd4, #0f1624d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#2c4b94e8, #192647eb, #1e283ae8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-goldBorder:
+    linear-gradient(to right, #1a2d5ce0, #3d62ade0, #c9a25ee3, #3d62ade0, #1a2d5ce8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+
+  --border-window-content: 5px ridge #2a3e6b;
+  --border-characterPortrait: 5px ridge #3b5899;
+  --border-tab-active: 3px ridge #4a6cb0;
+  --border-header: 2px solid #587cc4;
+  --border-macroBar: 2px solid #3c5480;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage .window-header {
+  border-bottom: 1px solid #4a6cb0;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage .character-type {
+  background: var(--background-goldBorder);
+  border-color: #3b5899;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage.mta-splat-ornaments {
+  --background-macroBar:
+    url("../../assets/mage/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/mage/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/mage/corner-tl.svg") no-repeat left 3px top 3px / 36px 36px,
+    url("../../assets/mage/corner-tr.svg") no-repeat right 3px top 3px / 36px 36px,
+    url("../../assets/mage/corner-bl.svg") no-repeat left 3px bottom 3px / 36px 36px,
+    url("../../assets/mage/corner-br.svg") no-repeat right 3px bottom 3px / 36px 36px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 12px rgba(24, 46, 98, 0.28);
+  background:
+    url("../../assets/mage/corner-tl.svg") no-repeat left 2px top 2px / 22px 22px,
+    url("../../assets/mage/corner-tr.svg") no-repeat right 2px top 2px / 22px 22px,
+    url("../../assets/mage/corner-bl.svg") no-repeat left 2px bottom 2px / 22px 22px,
+    url("../../assets/mage/corner-br.svg") no-repeat right 2px bottom 2px / 22px 22px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 11px;
+  opacity: 0.78;
+  background: url("../../assets/mage/divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage.mta-splat-fonts .characterSheet h1.character-name input {
+  font-family: "Amiri", Georgia, serif;
+  letter-spacing: 0.05em;
+}
+
+/* Variant nuances */
+.mta-sheet.mta-splat-skin.mta-splat-mage[data-mta-variant="scelesti"] {
+  --background-sheet-1:
+    linear-gradient(#3f246b85, #1e1233d4, #141020d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#3f246b85, #1e1233d4, #141020d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#4a297de8, #231638eb, #201a2ee8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --border-characterPortrait: 5px ridge #563280;
+  --border-tab-active: 3px ridge #623b8f;
+  --border-header: 2px solid #754ca6;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage[data-mta-variant="proximi"] {
+  --background-sheet-1:
+    linear-gradient(#24355e70, #151c2fd1, #121620d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#24355e70, #151c2fd1, #121620d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --border-characterPortrait: 5px ridge #3b4b70;
+  --border-header: 2px solid #4d6394;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mage[data-mta-variant="archmaster"] {
+  --border-header: 2px solid #d9b15f;
+  --border-characterPortrait: 5px ridge #b5924c;
+}

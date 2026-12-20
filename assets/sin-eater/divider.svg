@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <line x1="6" y1="8" x2="98" y2="8" stroke="#6aa8a3" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="142" y1="8" x2="234" y2="8" stroke="#6aa8a3" stroke-width="1" stroke-opacity="0.5"/>
+  <circle cx="62" cy="8" r="2" fill="#b8c4bc" fill-opacity="0.55"/>
+  <circle cx="178" cy="8" r="2" fill="#b8c4bc" fill-opacity="0.55"/>
+  <!-- Hourglass-keyhole spectral diamond -->
+  <polygon points="113,3 127,3 122,8 127,13 113,13 118,8" fill="#133332" stroke="#b8c4bc" stroke-width="0.9"/>
+  <circle cx="120" cy="8" r="1.6" fill="#6aa8a3"/>
+</svg>

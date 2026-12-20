@@ -2,17 +2,64 @@ export const MODULE_ID = "mta-splat-skins";
 
 /**
  * Registry of supported MtA character splat skins.
- * Keys must match `actor.system.characterType` values defined by the `mta` system.
- *
- * Add future splats here (mage, werewolf, changeling, demon, hunter,
- * sinEater, mummy, deviant, promethean, horror, mortal) along with their
- * stylesheet in `styles/splats/<id>.css` and registration in `module.json`.
+ * Keys must match `actor.system.characterType` values defined by `CONFIG.MTA.characterConfig.character`.
+ * `mortal` is intentionally excluded so humans remain on the default vanilla sheet.
  */
 export const SPLAT_SKINS = Object.freeze({
   vampire: Object.freeze({
     id: "vampire",
     cssClass: "mta-splat-vampire",
     variants: Object.freeze(["vampire", "ghoul"])
+  }),
+  mage: Object.freeze({
+    id: "mage",
+    cssClass: "mta-splat-mage",
+    variants: Object.freeze(["mage", "scelesti", "proximi", "archmaster"])
+  }),
+  werewolf: Object.freeze({
+    id: "werewolf",
+    cssClass: "mta-splat-werewolf",
+    variants: Object.freeze(["werewolf"])
+  }),
+  changeling: Object.freeze({
+    id: "changeling",
+    cssClass: "mta-splat-changeling",
+    variants: Object.freeze(["changeling", "fetch", "huntsman", "hobgoblin", "trueFae"])
+  }),
+  demon: Object.freeze({
+    id: "demon",
+    cssClass: "mta-splat-demon",
+    variants: Object.freeze(["demon"])
+  }),
+  hunter: Object.freeze({
+    id: "hunter",
+    cssClass: "mta-splat-hunter",
+    variants: Object.freeze(["hunter"])
+  }),
+  sinEater: Object.freeze({
+    id: "sin-eater",
+    cssClass: "mta-splat-sin-eater",
+    variants: Object.freeze(["sinEater"])
+  }),
+  mummy: Object.freeze({
+    id: "mummy",
+    cssClass: "mta-splat-mummy",
+    variants: Object.freeze(["mummy"])
+  }),
+  deviant: Object.freeze({
+    id: "deviant",
+    cssClass: "mta-splat-deviant",
+    variants: Object.freeze(["deviant"])
+  }),
+  promethean: Object.freeze({
+    id: "promethean",
+    cssClass: "mta-splat-promethean",
+    variants: Object.freeze(["promethean", "pandoran"])
+  }),
+  horror: Object.freeze({
+    id: "horror",
+    cssClass: "mta-splat-horror",
+    variants: Object.freeze(["horror", "humanHorror", "vampireHorror", "werewolfHorror"])
   })
 });
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <line x1="6" y1="8" x2="96" y2="8" stroke="#9ab0a5" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="144" y1="8" x2="234" y2="8" stroke="#9ab0a5" stroke-width="1" stroke-opacity="0.5"/>
+  <polygon points="52,8 60,5 68,8 60,11" fill="#2d5942" stroke="#9ab0a5" stroke-width="0.6" stroke-opacity="0.6"/>
+  <polygon points="172,8 180,5 188,8 180,11" fill="#2d5942" stroke="#9ab0a5" stroke-width="0.6" stroke-opacity="0.6"/>
+  <!-- Crescent moon & fang diamond -->
+  <path d="M120 2 A6 6 0 1 0 120 14 A4.2 4.2 0 1 1 120 2 Z" fill="#9ab0a5" fill-opacity="0.82"/>
+  <polygon points="102,8 112,4 114,8 112,12" fill="#2d5942" stroke="#9ab0a5" stroke-width="0.7"/>
+  <polygon points="138,8 128,4 126,8 128,12" fill="#2d5942" stroke="#9ab0a5" stroke-width="0.7"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <line x1="6" y1="8" x2="98" y2="8" stroke="#cf8350" stroke-width="1" stroke-opacity="0.52"/>
+  <line x1="142" y1="8" x2="234" y2="8" stroke="#cf8350" stroke-width="1" stroke-opacity="0.52"/>
+  <line x1="82" y1="5" x2="82" y2="11" stroke="#42251a" stroke-width="1.2" stroke-opacity="0.7"/>
+  <line x1="158" y1="5" x2="158" y2="11" stroke="#42251a" stroke-width="1.2" stroke-opacity="0.7"/>
+  <!-- Alchemical fire triangle / Pyros core -->
+  <polygon points="120,1.5 127,13.5 113,13.5" fill="#42251a" stroke="#cf8350" stroke-width="0.9"/>
+  <polygon points="120,5 123.5,11.5 116.5,11.5" fill="#cf8350"/>
+</svg>

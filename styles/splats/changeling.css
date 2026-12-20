@@ -1,0 +1,102 @@
+/* MtA - Splat Sheet Skins: Changeling Subtle Hedge Art Nouveau Touch
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-changeling`.
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling {
+  --background-sheet-1:
+    linear-gradient(#24615385, #142b26d4, #101c1ad6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#24615385, #142b26d4, #101c1ad6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#286b5ce8, #193630eb, #1b2e2be8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-goldBorder:
+    linear-gradient(to right, #194238e0, #3f8273e0, #bfa169e3, #3f8273e0, #194238e8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+
+  --border-window-content: 5px ridge #245247;
+  --border-characterPortrait: 5px ridge #327364;
+  --border-tab-active: 3px ridge #3f8273;
+  --border-header: 2px solid #529484;
+  --border-macroBar: 2px solid #356358;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling .window-header {
+  border-bottom: 1px solid #3f8273;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling .character-type {
+  background: var(--background-goldBorder);
+  border-color: #327364;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling.mta-splat-ornaments {
+  --background-macroBar:
+    url("../../assets/changeling/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/changeling/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/changeling/corner-tl.svg") no-repeat left 3px top 3px / 36px 36px,
+    url("../../assets/changeling/corner-tr.svg") no-repeat right 3px top 3px / 36px 36px,
+    url("../../assets/changeling/corner-bl.svg") no-repeat left 3px bottom 3px / 36px 36px,
+    url("../../assets/changeling/corner-br.svg") no-repeat right 3px bottom 3px / 36px 36px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 12px rgba(18, 56, 48, 0.28);
+  background:
+    url("../../assets/changeling/corner-tl.svg") no-repeat left 2px top 2px / 22px 22px,
+    url("../../assets/changeling/corner-tr.svg") no-repeat right 2px top 2px / 22px 22px,
+    url("../../assets/changeling/corner-bl.svg") no-repeat left 2px bottom 2px / 22px 22px,
+    url("../../assets/changeling/corner-br.svg") no-repeat right 2px bottom 2px / 22px 22px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 11px;
+  opacity: 0.78;
+  background: url("../../assets/changeling/divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling.mta-splat-fonts .characterSheet h1.character-name input {
+  font-family: "Amiri", Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+
+/* Variant nuances */
+.mta-sheet.mta-splat-skin.mta-splat-changeling[data-mta-variant="fetch"] {
+  --background-sheet-1:
+    linear-gradient(#2e4a4770, #192423d1, #121717d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#2e4a4770, #192423d1, #121717d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --border-characterPortrait: 5px ridge #3b5955;
+  --border-header: 2px solid #4d706c;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-changeling[data-mta-variant="trueFae"] {
+  --background-sheet-1:
+    linear-gradient(#42265c85, #183630d4, #121a1cd6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --border-characterPortrait: 5px ridge #7c5295;
+  --border-header: 2px solid #bfa169;
+}

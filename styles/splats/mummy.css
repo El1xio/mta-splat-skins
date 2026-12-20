@@ -1,0 +1,81 @@
+/* MtA - Splat Sheet Skins: Mummy Subtle Pharaonic Gold & Lapis Touch
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-mummy`.
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy {
+  --background-sheet-1:
+    linear-gradient(#7a5c2285, #302412d4, #1c170fd6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#7a5c2285, #302412d4, #1c170fd6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#7d5d22e8, #382a13eb, #24211ce8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-goldBorder:
+    linear-gradient(to right, #2b4478e0, #8a6826e0, #d9b566e3, #8a6826e0, #2b4478e8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+
+  --border-window-content: 5px ridge #6b5120;
+  --border-characterPortrait: 5px ridge #99742c;
+  --border-tab-active: 3px ridge #a67f32;
+  --border-header: 2px solid #c99d44;
+  --border-macroBar: 2px solid #755b26;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy .window-header {
+  border-bottom: 1px solid #99742c;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy .character-type {
+  background: var(--background-goldBorder);
+  border-color: #8a6826;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy.mta-splat-ornaments {
+  --background-macroBar:
+    url("../../assets/mummy/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/mummy/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/mummy/corner-tl.svg") no-repeat left 3px top 3px / 36px 36px,
+    url("../../assets/mummy/corner-tr.svg") no-repeat right 3px top 3px / 36px 36px,
+    url("../../assets/mummy/corner-bl.svg") no-repeat left 3px bottom 3px / 36px 36px,
+    url("../../assets/mummy/corner-br.svg") no-repeat right 3px bottom 3px / 36px 36px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 12px rgba(68, 48, 12, 0.28);
+  background:
+    url("../../assets/mummy/corner-tl.svg") no-repeat left 2px top 2px / 22px 22px,
+    url("../../assets/mummy/corner-tr.svg") no-repeat right 2px top 2px / 22px 22px,
+    url("../../assets/mummy/corner-bl.svg") no-repeat left 2px bottom 2px / 22px 22px,
+    url("../../assets/mummy/corner-br.svg") no-repeat right 2px bottom 2px / 22px 22px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 11px;
+  opacity: 0.78;
+  background: url("../../assets/mummy/divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-mummy.mta-splat-fonts .characterSheet h1.character-name input {
+  font-family: "Modesto Condensed", "Amiri", Georgia, serif;
+  letter-spacing: 0.06em;
+}

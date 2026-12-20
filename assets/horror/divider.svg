@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <path d="M6 8 Q48 4 96 8" stroke="#9d75b5" stroke-width="1" stroke-opacity="0.48"/>
+  <path d="M144 8 Q192 12 234 8" stroke="#9d75b5" stroke-width="1" stroke-opacity="0.48"/>
+  <!-- Eclipse eye center -->
+  <path d="M104 8 Q120 0 136 8 Q120 16 104 8 Z" fill="#2b1438" stroke="#9d75b5" stroke-width="0.9"/>
+  <circle cx="120" cy="8" r="3.6" fill="#9d75b5"/>
+  <ellipse cx="120" cy="8" rx="1.2" ry="3.2" fill="#120917"/>
+</svg>

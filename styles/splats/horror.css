@@ -1,0 +1,98 @@
+/* MtA - Splat Sheet Skins: Horror Subtle Eldritch Dread Touch
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-horror`.
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-horror {
+  --background-sheet-1:
+    linear-gradient(#4c236185, #241330d4, #16101ed6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#4c236185, #241330d4, #16101ed6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#5a2b73e8, #2c1738eb, #22192be8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-goldBorder:
+    linear-gradient(to right, #2e153de0, #663480e0, #9d75b5e3, #663480e0, #2e153de8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+
+  --border-window-content: 5px ridge #402152;
+  --border-characterPortrait: 5px ridge #5a2b73;
+  --border-tab-active: 3px ridge #6b3687;
+  --border-header: 2px solid #7f469e;
+  --border-macroBar: 2px solid #4e2b61;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror .window-header {
+  border-bottom: 1px solid #6b3687;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror .character-type {
+  background: var(--background-goldBorder);
+  border-color: #5a2b73;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror.mta-splat-ornaments {
+  --background-macroBar:
+    url("../../assets/horror/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/horror/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/horror/corner-tl.svg") no-repeat left 3px top 3px / 36px 36px,
+    url("../../assets/horror/corner-tr.svg") no-repeat right 3px top 3px / 36px 36px,
+    url("../../assets/horror/corner-bl.svg") no-repeat left 3px bottom 3px / 36px 36px,
+    url("../../assets/horror/corner-br.svg") no-repeat right 3px bottom 3px / 36px 36px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 12px rgba(42, 16, 56, 0.32);
+  background:
+    url("../../assets/horror/corner-tl.svg") no-repeat left 2px top 2px / 22px 22px,
+    url("../../assets/horror/corner-tr.svg") no-repeat right 2px top 2px / 22px 22px,
+    url("../../assets/horror/corner-bl.svg") no-repeat left 2px bottom 2px / 22px 22px,
+    url("../../assets/horror/corner-br.svg") no-repeat right 2px bottom 2px / 22px 22px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 11px;
+  opacity: 0.78;
+  background: url("../../assets/horror/divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror.mta-splat-fonts .characterSheet h1.character-name input {
+  font-family: "Modesto Condensed", "Amiri", Georgia, serif;
+  letter-spacing: 0.05em;
+}
+
+/* Variant nuances */
+.mta-sheet.mta-splat-skin.mta-splat-horror[data-mta-variant="vampireHorror"] {
+  --background-sheet-1:
+    linear-gradient(#6e1f3e85, #2b1121d4, #1a0f18d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --border-characterPortrait: 5px ridge #7a2645;
+  --border-header: 2px solid #962f52;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-horror[data-mta-variant="werewolfHorror"] {
+  --background-sheet-1:
+    linear-gradient(#2c424285, #1b2129d4, #13161cd6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --border-characterPortrait: 5px ridge #425c54;
+  --border-header: 2px solid #59756d;
+}

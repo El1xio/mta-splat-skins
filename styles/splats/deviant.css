@@ -1,0 +1,82 @@
+/* MtA - Splat Sheet Skins: Deviant Subtle Fractured Clinical Touch
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-deviant`.
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant {
+  --background-sheet-1:
+    linear-gradient(#5c532085, #292613d4, #191812d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(#5c532085, #292613d4, #191812d6, #0b1013f0),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(#6b6022e8, #302d15eb, #24231ae8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-goldBorder:
+    linear-gradient(to right, #3b3618e0, #786a24e0, #c4b258e3, #786a24e0, #3b3618e8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+
+  --border-window-content: 5px ridge #4d4822;
+  --border-characterPortrait: 5px ridge #736624;
+  --border-tab-active: 3px ridge #857629;
+  --border-header: 2px solid #9e8c30;
+  --border-macroBar: 2px solid #595224;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant .window-header {
+  border-bottom: 1px solid #857629;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant .character-type {
+  background: var(--background-goldBorder);
+  border-color: #736624;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant.mta-splat-ornaments {
+  --background-macroBar:
+    url("../../assets/deviant/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/deviant/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/deviant/corner-tl.svg") no-repeat left 3px top 3px / 36px 36px,
+    url("../../assets/deviant/corner-tr.svg") no-repeat right 3px top 3px / 36px 36px,
+    url("../../assets/deviant/corner-bl.svg") no-repeat left 3px bottom 3px / 36px 36px,
+    url("../../assets/deviant/corner-br.svg") no-repeat right 3px bottom 3px / 36px 36px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 12px rgba(48, 44, 14, 0.28);
+  background:
+    url("../../assets/deviant/corner-tl.svg") no-repeat left 2px top 2px / 22px 22px,
+    url("../../assets/deviant/corner-tr.svg") no-repeat right 2px top 2px / 22px 22px,
+    url("../../assets/deviant/corner-bl.svg") no-repeat left 2px bottom 2px / 22px 22px,
+    url("../../assets/deviant/corner-br.svg") no-repeat right 2px bottom 2px / 22px 22px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 11px;
+  opacity: 0.78;
+  background: url("../../assets/deviant/divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-deviant.mta-splat-fonts .characterSheet h1.character-name input {
+  font-family: "Bruno Ace", "Signika Negative", sans-serif;
+  letter-spacing: 0.03em;
+  font-size: 0.92em;
+}
