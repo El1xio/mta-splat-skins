@@ -7,11 +7,11 @@
       },
       "EnableOrnaments": {
         "Name": "Enable decorative ornaments",
-        "Hint": "Displays splat-specific corner filigree, ornate dividers, portrait brackets, and subtle central watermark."
+        "Hint": "Displays subtle splat-specific decorative accents (corner filigree, portrait frame, name finial, and macro bar ornaments)."
       },
       "EnableSplatFonts": {
         "Name": "Enable splat typography",
-        "Hint": "Applies splat-themed display fonts to headings and tabs without affecting readability of numbers or body text."
+        "Hint": "Applies a splat-themed font to the character name only without altering the rest of the sheet."
       }
     }
   }

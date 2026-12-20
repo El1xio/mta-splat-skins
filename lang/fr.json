@@ -7,11 +7,11 @@
       },
       "EnableOrnaments": {
         "Name": "Activer les ornements décoratifs",
-        "Hint": "Affiche les filigranes d'angles, bordures ornementées, encadrements de portrait et filigrane central propres à chaque splat."
+        "Hint": "Affiche de discrets accents gothiques propres à chaque splat (coins filigranés, encadrement de portrait, ornement du nom et barre de macros)."
       },
       "EnableSplatFonts": {
         "Name": "Activer la typographie par splat",
-        "Hint": "Applique une police de titres et d'onglets assortie à l'esthétique du splat (sans modifier la lisibilité des valeurs numériques ni du texte courant)."
+        "Hint": "Applique une police assortie à l'esthétique du splat sur le nom du personnage sans modifier le reste de la fiche."
       }
     }
   }

@@ -23,11 +23,11 @@
     <!-- Corner gothic rose / fleur finial -->
     <circle cx="38" cy="38" r="10.5" fill="#2c0a12" stroke="#b55666" stroke-width="1.5"/>
     <path d="M38 25 L42.5 34 L51 38 L42.5 42 L38 51 L33.5 42 L25 38 L33.5 34 Z" fill="#b55666" stroke="#1a070b" stroke-width="0.9"/>
-    <circle cx="38" cy="38" r="3" fill="#e5b8a8"/>
+    <circle cx="38" cy="38" r="3" fill="#c99c8e"/>
 
     <!-- Diagonal gothic diamond drop -->
     <path d="M74 74 L84 68 L94 74 L84 92 Z" fill="#6e1f2d" stroke="#c86b7a" stroke-width="1.1"/>
-    <path d="M84 73 L87.5 78 L84 85 L80.5 78 Z" fill="#d97b8a"/>
+    <path d="M84 73 L87.5 78 L84 85 L80.5 78 Z" fill="#b35c6b"/>
 
     <!-- Trailing trefoil accents -->
     <circle cx="176" cy="13" r="3.2" fill="#b55666" stroke="#1a070b" stroke-width="0.8"/>

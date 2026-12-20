@@ -16,10 +16,10 @@ Module **Foundry VTT v14** pour le système **Chronicles of Darkness 2e (`mta`)*
 ## Splats disponibles
 
 ### Vampire (`vampire`)
-- Palette pourpre gothique, obsidienne et or terni.
-- Ornements vectoriels locaux (SVG) : coins filigranés, rosace centrale en filigrane discret, séparateurs gothiques pour les boîtes de statistiques, ornements de la barre de macros et équerres de portrait.
-- Typographie gothique/sérif hors-ligne (`Amiri`, `Modesto Condensed`, `Georgia`) sur les titres et onglets.
-- **Variante Goule (`ghoul`)** : teinte sang-séché plus sobre et lueurs atténuées pour distinguer subtilement les goules des vampires.
+- Touche pourpre gothique discrète conservant l'essentiel du rendu MtA d'origine (tableaux, boutons, champs, onglets inactifs et couleurs de jets inchangés).
+- Ornements vectoriels locaux (SVG) subtils : coins filigranés sur le corps de fiche et le portrait, petit fleuron sous le nom du personnage, ornements gothiques de la barre de macros.
+- Typographie sérif hors-ligne (`Amiri`, `Modesto Condensed`, `Georgia`) appliquée uniquement au nom du personnage.
+- **Variante Goule (`ghoul`)** : teinte bordeaux encore plus sobre pour se situer subtilement entre Mortel et Vampire.
 
 ## Ajouter un nouveau splat
 
