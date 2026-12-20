@@ -1,5 +1,10 @@
 # MtA - Splat Sheet Skins
 
+**URL du manifeste (Foundry VTT)** :
+```text
+https://github.com/El1xio/mta-splat-skins/releases/latest/download/module.json
+```
+
 Module **Foundry VTT v14** pour le système **Chronicles of Darkness 2e (`mta`)** qui applique une **touche visuelle subtile** dédiée à chaque *splat* surnaturel sur la fiche de personnage, tout en conservant la mise en page, les tableaux, les boutons, les champs et l'ergonomie d'origine du système.
 
 > Les **humains / mortels** (`mortal`, `sleepwalker`, `alchemist`) conservent volontairement la fiche `mta` d'origine sans aucune modification.
