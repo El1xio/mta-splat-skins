@@ -1,0 +1,35 @@
+/* MtA - Splat Sheet Skins: shared structural rules.
+ * Preserves the default MtA actor sheet layout while allowing splat themes
+ * to style colors, borders, backgrounds, typography, and non-blocking ornaments.
+ */
+
+.mta-sheet.mta-splat-skin .characterSheet .portrait,
+.mta-sheet.mta-splat-skin .characterSheet h1.character-name,
+.mta-sheet.mta-splat-skin .characterSheet .gold-border {
+  position: relative;
+}
+
+.mta-sheet.mta-splat-skin .characterSheet .portrait img.profile-img {
+  width: 195px;
+  height: 195px;
+  min-height: 195px;
+}
+
+.mta-sheet.mta-splat-skin .characterSheet .statBox,
+.mta-sheet.mta-splat-skin .characterSheet .kInput,
+.mta-sheet.mta-splat-skin .characterSheet .sheet-tabs .item,
+.mta-sheet.mta-splat-skin .characterSheet .stoneButton,
+.mta-sheet.mta-splat-skin .characterSheet input[type="text"],
+.mta-sheet.mta-splat-skin .characterSheet input[type="number"],
+.mta-sheet.mta-splat-skin .characterSheet .item-image {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mta-sheet.mta-splat-skin .characterSheet .portrait::before,
+.mta-sheet.mta-splat-skin .characterSheet .portrait::after,
+.mta-sheet.mta-splat-skin .characterSheet h1.character-name::before,
+.mta-sheet.mta-splat-skin .characterSheet h1.character-name::after,
+.mta-sheet.mta-splat-skin .characterSheet .gold-border::before,
+.mta-sheet.mta-splat-skin .characterSheet .gold-border::after {
+  pointer-events: none;
+}

@@ -1,0 +1,408 @@
+/* MtA - Splat Sheet Skins: Vampire Gothic Crimson Skin
+ * Strictly scoped to `.mta-sheet.mta-splat-skin.mta-splat-vampire`.
+ * Relative paths resolve from `styles/splats/`:
+ *   - Module assets: ../../assets/vampire/
+ *   - MtA textures:  ../../../../systems/mta/ui/
+ */
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire {
+  /* Core palette */
+  --color-active: #d95b6a;
+  --color-accent-neg-faint: rgba(168, 34, 54, 0.36);
+
+  /* Backgrounds */
+  --background-sheet-0: #0c0608;
+  --background-sheet-1:
+    linear-gradient(180deg, rgba(112, 22, 38, 0.56) 0%, rgba(36, 11, 18, 0.86) 36%, rgba(16, 7, 10, 0.94) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-sheet-2:
+    linear-gradient(180deg, rgba(30, 10, 15, 0.88) 0%, rgba(15, 6, 9, 0.9) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(180deg, rgba(118, 24, 42, 0.52) 0%, rgba(42, 12, 20, 0.84) 45%, rgba(16, 6, 9, 0.94) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-text-header:
+    linear-gradient(to right, rgba(16, 6, 9, 0.95), rgba(110, 24, 40, 0.62), rgba(110, 24, 40, 0.62), rgba(16, 6, 9, 0.95)),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-table-header:
+    linear-gradient(180deg, rgba(108, 26, 42, 0.78) 0%, rgba(42, 11, 18, 0.92) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-subtable-header:
+    linear-gradient(180deg, rgba(84, 24, 36, 0.78) 0%, rgba(32, 10, 15, 0.92) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab:
+    linear-gradient(180deg, rgba(24, 8, 12, 0.92) 0%, rgba(12, 5, 8, 0.95) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(180deg, rgba(120, 26, 44, 0.88) 0%, rgba(56, 14, 23, 0.94) 55%, rgba(32, 9, 15, 0.96) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-table: #14080b;
+  --background-table-row-even: rgba(185, 42, 66, 0.06);
+  --background-table-row-hover: #240c12;
+  --background-button:
+    linear-gradient(180deg, rgba(132, 42, 58, 0.74) 0%, rgba(54, 15, 24, 0.88) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-button-add:
+    linear-gradient(180deg, rgba(146, 36, 56, 0.78) 0%, rgba(62, 14, 24, 0.92) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-button-remove:
+    linear-gradient(180deg, rgba(208, 44, 58, 0.8) 0%, rgba(76, 8, 16, 0.92) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-input: #14080b;
+  --background-input-active: #521521e8;
+  --background-textarea: #eadad0;
+  --background-macroBar:
+    url("../../assets/vampire/macro-ornament-right.svg") border-box no-repeat right -4px top -4px / contain,
+    url("../../assets/vampire/macro-ornament-left.svg") border-box no-repeat left -4px top -4px / contain,
+    linear-gradient(180deg, rgba(58, 14, 24, 0.45) 0%, rgba(16, 6, 9, 0.82) 100%);
+  --background-goldBorder:
+    linear-gradient(to right, #3c0e18e8, #8c2839e8, #c48e66e6, #8c2839e8, #3c0e18e8),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-select-characterType: rgba(20, 6, 10, 0.65);
+  --background-niceNumber-hover: #6e1c2c;
+
+  /* Borders & glows */
+  --border-input: 1px ridge #5e222e;
+  --border-input-active: 1px ridge #cc4b5e;
+  --border-sheet-block: 2px ridge #4c1b26;
+  --border-tab: 3px solid rgba(16, 4, 8, 0.72);
+  --border-tab-active: 3px ridge #992c3e;
+  --border-textarea: 3px ridge #6d1f2e;
+  --border-window-content: 5px ridge #4e1722;
+  --border-macroBar: 2px solid #6b212e;
+  --border-characterPortrait: 5px ridge #6d1e2e;
+  --border-goldBorder: 2px groove #2e0c14;
+  --border-select-characterType: 2px groove #3b101a;
+  --border-header: 2px solid #a12b3d;
+  --border-header-attributes: 2px solid #9c283a;
+  --box-shadow-input-active: 0 0 8px rgba(190, 38, 62, 0.72);
+  --box-shadow-button-hover: inset 0 0 6px 2px rgba(214, 72, 92, 0.72);
+  --box-shadow-select-characterType: inset 0 0 6px #000000;
+  --border-color-checkBox-hover: #cc4b5e;
+  --border-statBox-hover: 2px solid #bf394d;
+  --border-boxes: 2px ridge #4c1b26;
+  --border-boxes-hover: 2px ridge #d95b6a;
+  --border-button: 1px solid #7d2636;
+  --border-button-macro: 1px solid #6b212e;
+
+  /* Interactive & text colors */
+  --text-shadow-rollable-hover: -1px -1px 0 #8a1629, 1px -1px 0 #8a1629, -1px 1px 0 #8a1629, 1px 1px 0 #d95b6a;
+  --text-shadow-rollable-checked: 0 0 10px #d95b6a;
+  --color-rollable-checked: #ff6e7f;
+  --color-specialty-hover: #f28a96;
+  --filter-button-macro-hover: sepia(65%) saturate(380%) hue-rotate(308deg) brightness(112%) contrast(102%);
+
+  --color-text-sheetBody: #d8c6c9;
+  --color-header-table-first: #e5ab94;
+  --color-header-table: #f3e4de;
+  --color-itemName-hover: #f28a96;
+  --color-header-hover: #f7b2ba;
+  --border-img-item: 1px ridge #6b222f;
+  --background-color-img-item: #240c12;
+  --box-shadow-img-item: inset 0 0 2px 1px #120407;
+  --color-input: #d9c4c8;
+  --color-input-disabled: #f4e6e0;
+}
+
+/* Window frame */
+.mta-sheet.mta-splat-skin.mta-splat-vampire .window-header {
+  background: linear-gradient(180deg, #2b0c14 0%, #140509 100%);
+  border-bottom: 1px solid #7d2232;
+  color: #f3e3dd;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .window-header a {
+  color: #e6c6bc;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .window-header a:hover {
+  color: #ff8a98;
+  text-shadow: 0 0 6px rgba(217, 91, 106, 0.7);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.window-app .window-content {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(128, 22, 40, 0.24) 0%, transparent 58%),
+    radial-gradient(ellipse at 50% 100%, rgba(92, 14, 28, 0.28) 0%, transparent 52%),
+    var(--background-sheet-0);
+  scrollbar-color: #6d1e2e #100608;
+  scrollbar-width: thin;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.window-app .window-content::-webkit-scrollbar {
+  width: 9px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.window-app .window-content::-webkit-scrollbar-track {
+  background: #100608;
+  border-left: 1px solid #351018;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.window-app .window-content::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7d2232, #4d131f);
+  border: 1px solid #992c3e;
+  border-radius: 2px;
+}
+
+/* Inputs, selection, and readable parchment textareas */
+.mta-sheet.mta-splat-skin.mta-splat-vampire input {
+  color: #f2e4de;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire input[type="text"]:focus,
+.mta-sheet.mta-splat-skin.mta-splat-vampire input[type="number"]:focus,
+.mta-sheet.mta-splat-skin.mta-splat-vampire input[type="password"]:focus {
+  box-shadow: 0 0 6px rgba(204, 75, 94, 0.78);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire input[type="text"]::selection,
+.mta-sheet.mta-splat-skin.mta-splat-vampire input[type="number"]::selection {
+  background: rgba(168, 34, 54, 0.8);
+  color: #ffffff;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire textarea,
+.mta-sheet.mta-splat-skin.mta-splat-vampire .editor {
+  color: #1b0d10;
+  background: var(--background-textarea);
+  border: var(--border-textarea);
+}
+
+/* Hardcoded MTA header / tab / table accents */
+.mta-sheet.mta-splat-skin.mta-splat-vampire .characterSheet .statBox h4 {
+  color: #f5e6e0;
+  border-bottom: 1px solid rgba(185, 42, 66, 0.35);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .characterSheet .statBox .second-description {
+  color: #f0cfc0;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .character-type {
+  background:
+    linear-gradient(135deg, #2d0b14e8 0%, #7d1e30e8 48%, #2d0b14e8 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  border: 2px ridge #852637;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.65);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .character-type select {
+  color: #f6e7e1;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .sheet-tabs .item {
+  color: #ebd3ca;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .sheet-tabs .item.active {
+  color: #fff2ed;
+  border-top-color: #c44558;
+  box-shadow: inset 0 2px 10px rgba(217, 91, 106, 0.32);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-table .cell.header.first {
+  color: #e6aa94;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-table .cell.header.first .button:hover {
+  color: #ff8a98;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-table .cell.header.item-create,
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-table .cell.header.item-create-subtype {
+  border-left: 1px solid rgba(229, 171, 148, 0.25);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-table .cell.piercing {
+  color: #e8a596;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-table .item-summary {
+  border-bottom: 2px inset #7d1e30;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-image {
+  border: 1px ridge #6b222f;
+  background-color: #240c12;
+  box-shadow: inset 0 0 2px 1px #120407;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-image.equipped,
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-image.effectActive {
+  border-color: #d95b6a;
+  box-shadow: 0 0 10px rgba(217, 91, 106, 0.72);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .item-name:hover span {
+  color: #ff7d8d;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .activeTouchstone {
+  color: #ff7d8d;
+  text-shadow: 0 0 6px rgba(217, 91, 106, 0.55);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .kMageTracker .niceNumber {
+  color: #e6a090;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .expBox {
+  background: var(--background-sheet-2);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .expBox input[type="number"].borderInput.disabled {
+  color: #e8be86;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .checkBox input + span:before {
+  color: #d95b6a;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .charMacroButton {
+  background: linear-gradient(180deg, rgba(84, 20, 32, 0.85) 0%, rgba(28, 8, 13, 0.92) 100%);
+  border: 1px solid #7d2232;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .charMacroButton:hover {
+  border-color: #d95b6a;
+  box-shadow: inset 0 0 6px rgba(217, 91, 106, 0.48);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire input.fancyComboBox + div > div:hover,
+.mta-sheet.mta-splat-skin.mta-splat-vampire input.fancyComboBox + div > div.active {
+  background: rgba(168, 34, 54, 0.32);
+  color: #fff2ed;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire input.fancyComboBox + div > div.kOptionHeader {
+  background: #4e1520;
+  color: #f0c2b2;
+}
+
+/* Subtle compatibility styling for mta-beast-type */
+.mta-sheet.mta-splat-skin.mta-splat-vampire .mta-beast-panel {
+  background: var(--background-sheet-2);
+  border-color: #5e1d2a;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .mta-beast-panel .mta-beast-option:hover:not(:disabled),
+.mta-sheet.mta-splat-skin.mta-splat-vampire .mta-beast-panel .mta-beast-option:focus-visible:not(:disabled) {
+  box-shadow: inset 0 0 7px rgba(217, 91, 106, 0.42);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire .mta-beast-panel .mta-beast-title i {
+  color: #d95b6a;
+}
+
+/* Gothic Decorative Ornaments (toggleable via `enableOrnaments`) */
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .sheet-body {
+  background:
+    url("../../assets/vampire/corner-tl.svg") no-repeat left 3px top 3px / 48px 48px,
+    url("../../assets/vampire/corner-tr.svg") no-repeat right 3px top 3px / 48px 48px,
+    url("../../assets/vampire/corner-bl.svg") no-repeat left 3px bottom 3px / 48px 48px,
+    url("../../assets/vampire/corner-br.svg") no-repeat right 3px bottom 3px / 48px 48px,
+    url("../../assets/vampire/watermark-crest.svg") no-repeat center center / 260px 260px,
+    var(--background-sheet-1);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .gold-border {
+  background:
+    url("../../assets/vampire/gothic-divider.svg") no-repeat center center / auto 13px,
+    var(--background-goldBorder);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 195px;
+  height: 195px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 22px rgba(108, 12, 28, 0.52);
+  background:
+    url("../../assets/vampire/corner-tl.svg") no-repeat left 3px top 3px / 28px 28px,
+    url("../../assets/vampire/corner-tr.svg") no-repeat right 3px top 3px / 28px 28px,
+    url("../../assets/vampire/corner-bl.svg") no-repeat left 3px bottom 3px / 28px 28px,
+    url("../../assets/vampire/corner-br.svg") no-repeat right 3px bottom 3px / 28px 28px;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet h1.character-name::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  width: 210px;
+  height: 14px;
+  background: url("../../assets/vampire/gothic-divider.svg") no-repeat center center / contain;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .attributes-list li.attributes-header.major .attribute-header::before,
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .attributes-list li.attributes-header.major .attribute-header::after {
+  color: #cf8c78;
+  opacity: 0.72;
+  font-size: 0.8em;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .attributes-list li.attributes-header.major .attribute-header::before {
+  content: "❖ ";
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-ornaments .characterSheet .attributes-list li.attributes-header.major .attribute-header::after {
+  content: " ❖";
+}
+
+/* Gothic Display Typography (toggleable via `enableSplatFonts`) */
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-fonts .characterSheet h1.character-name input,
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-fonts .characterSheet .sheet-tabs .item,
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-fonts .characterSheet .statBox h4,
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-fonts .characterSheet .attributes-list li.attributes-header.major,
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-fonts .characterSheet .item-table .cell.header.first {
+  font-family: "Amiri", "Modesto Condensed", Georgia, serif;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire.mta-splat-fonts .characterSheet h1.character-name input {
+  letter-spacing: 0.05em;
+}
+
+/* Ghoul Variant: slightly darker, muted dried-blood crimson nuance */
+.mta-sheet.mta-splat-skin.mta-splat-vampire[data-mta-variant="ghoul"] {
+  --color-active: #b86a73;
+  --background-sheet-1:
+    linear-gradient(180deg, rgba(77, 24, 34, 0.48) 0%, rgba(28, 12, 16, 0.88) 40%, rgba(15, 8, 10, 0.95) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-statBox:
+    linear-gradient(180deg, rgba(77, 24, 34, 0.46) 0%, rgba(30, 13, 17, 0.86) 50%, rgba(15, 8, 10, 0.95) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-tab-active:
+    linear-gradient(180deg, rgba(92, 30, 42, 0.82) 0%, rgba(44, 15, 21, 0.94) 60%, rgba(26, 10, 14, 0.96) 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  --background-input-active: #3d161ee0;
+  --border-characterPortrait: 5px ridge #4d1822;
+  --border-tab-active: 3px ridge #7a2938;
+  --border-header: 2px solid #7a2938;
+  --border-header-attributes: 2px solid #7a2938;
+  --border-input-active: 1px ridge #9e4252;
+  --border-statBox-hover: 2px solid #8f3545;
+  --box-shadow-input-active: 0 0 6px rgba(122, 41, 56, 0.58);
+  --box-shadow-button-hover: inset 0 0 5px 1px rgba(158, 66, 82, 0.55);
+  --color-rollable-checked: #e0828d;
+  --text-shadow-rollable-checked: 0 0 7px rgba(184, 106, 115, 0.65);
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire[data-mta-variant="ghoul"] .character-type {
+  background:
+    linear-gradient(135deg, #240c11e8 0%, #59202be8 48%, #240c11e8 100%),
+    url("../../../../systems/mta/ui/rock.jpg") repeat;
+  border-color: #63232f;
+}
+
+.mta-sheet.mta-splat-skin.mta-splat-vampire[data-mta-variant="ghoul"].window-app .window-content {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(86, 26, 36, 0.16) 0%, transparent 56%),
+    radial-gradient(ellipse at 50% 100%, rgba(62, 18, 26, 0.18) 0%, transparent 50%),
+    var(--background-sheet-0);
+}

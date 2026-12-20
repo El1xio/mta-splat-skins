@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 16" fill="none">
+  <!-- Horizontal filigree rails -->
+  <line x1="6" y1="8" x2="96" y2="8" stroke="#d8a27c" stroke-width="1" stroke-opacity="0.55"/>
+  <line x1="144" y1="8" x2="234" y2="8" stroke="#d8a27c" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Left & right gothic spears -->
+  <path d="M28 8 L36 5 L42 8 L36 11 Z" fill="#852132" stroke="#e5b8a8" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M212 8 L204 5 L198 8 L204 11 Z" fill="#852132" stroke="#e5b8a8" stroke-width="0.6" stroke-opacity="0.6"/>
+
+  <!-- Flanking flourishes -->
+  <path d="M96 8 C84 3, 72 3, 62 8 C72 13, 84 13, 96 8 Z" fill="#4f131f" stroke="#d8a27c" stroke-width="0.8" stroke-opacity="0.75"/>
+  <path d="M144 8 C156 3, 168 3, 178 8 C168 13, 156 13, 144 8 Z" fill="#4f131f" stroke="#d8a27c" stroke-width="0.8" stroke-opacity="0.75"/>
+
+  <!-- Centered gothic diamond-rose finial -->
+  <path d="M100 8 L112 3 L120 1 L128 3 L140 8 L128 13 L120 15 L112 13 Z" fill="#2c0a12" stroke="#e5b8a8" stroke-width="0.9" stroke-opacity="0.85"/>
+  <path d="M120 3 L125.5 8 L120 13 L114.5 8 Z" fill="#b84255" stroke="#f2d6c4" stroke-width="0.6"/>
+  <circle cx="120" cy="8" r="1.8" fill="#f7e2d5"/>
+</svg>

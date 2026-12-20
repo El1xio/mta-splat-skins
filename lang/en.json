@@ -1,0 +1,18 @@
+{
+  "MTA_SPLAT_SKINS": {
+    "Settings": {
+      "EnableSkins": {
+        "Name": "Enable splat sheet skins",
+        "Hint": "Automatically adapts the colors and visual atmosphere of the MtA character sheet based on the selected splat (e.g. Vampire)."
+      },
+      "EnableOrnaments": {
+        "Name": "Enable decorative ornaments",
+        "Hint": "Displays splat-specific corner filigree, ornate dividers, portrait brackets, and subtle central watermark."
+      },
+      "EnableSplatFonts": {
+        "Name": "Enable splat typography",
+        "Hint": "Applies splat-themed display fonts to headings and tabs without affecting readability of numbers or body text."
+      }
+    }
+  }
+}

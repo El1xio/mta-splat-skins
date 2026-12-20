@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" fill="none">
+  <!-- Subtle gothic cathedral rose-window watermark -->
+  <g stroke="#a82438" stroke-opacity="0.09" fill="#a82438" fill-opacity="0.055">
+    <circle cx="130" cy="130" r="118" fill="none" stroke-width="2.5"/>
+    <circle cx="130" cy="130" r="106" fill="none" stroke-width="1"/>
+    <circle cx="130" cy="130" r="76" fill="none" stroke-width="1.6"/>
+    <circle cx="130" cy="130" r="32" fill="none" stroke-width="1.5"/>
+
+    <!-- Cardinal gothic lancet petals -->
+    <path d="M130 12 C148 44, 154 78, 130 100 C106 78, 112 44, 130 12 Z" stroke-width="1.3"/>
+    <path d="M130 248 C148 216, 154 182, 130 160 C106 182, 112 216, 130 248 Z" stroke-width="1.3"/>
+    <path d="M12 130 C44 148, 78 154, 100 130 C78 106, 44 112, 12 130 Z" stroke-width="1.3"/>
+    <path d="M248 130 C216 148, 182 154, 160 130 C182 106, 216 112, 248 130 Z" stroke-width="1.3"/>
+
+    <!-- Diagonal gothic lancet petals -->
+    <g transform="rotate(45 130 130)">
+      <path d="M130 24 C144 50, 148 76, 130 96 C112 76, 116 50, 130 24 Z" stroke-width="1.1"/>
+      <path d="M130 236 C144 210, 148 184, 130 164 C112 184, 116 210, 130 236 Z" stroke-width="1.1"/>
+      <path d="M24 130 C50 144, 76 148, 96 130 C76 112, 50 116, 24 130 Z" stroke-width="1.1"/>
+      <path d="M236 130 C210 144, 184 148, 164 130 C184 112, 210 116, 236 130 Z" stroke-width="1.1"/>
+    </g>
+
+    <!-- Central chalice / blood-drop gothic emblem -->
+    <path d="M130 100 C138 116, 146 126, 146 137 C146 146, 139 154, 130 154 C121 154, 114 146, 114 137 C114 126, 122 116, 130 100 Z" stroke-width="1.4"/>
+    <path d="M130 110 L138 130 L130 148 L122 130 Z" fill-opacity="0.06" stroke-width="1"/>
+  </g>
+</svg>
